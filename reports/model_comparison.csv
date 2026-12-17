@@ -1,0 +1,5 @@
+model,precision@10,recall@10,ndcg@10,hit_rate@10,catalog_coverage,median_popularity_rank,users,seconds
+Most popular,0.0794,0.0819,0.0901,0.4452,0.0039,6.0,9991,0.8
+Item-kNN (cosine),0.2413,0.2496,0.2867,0.8412,0.3773,68.0,9991,12.4
+ALS matrix factorisation,0.2554,0.265,0.284,0.8781,0.2922,230.0,9991,20.2
+EASE,0.365,0.3777,0.4125,0.9428,0.5137,259.0,9991,60.3
