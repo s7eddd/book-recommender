@@ -1,0 +1,5 @@
+model,hit_rate@10,precision@10,users
+Most popular,0.1523,0.0243,9161
+Item-kNN (cosine),0.2591,0.0418,9161
+ALS matrix factorisation,0.3034,0.0448,9161
+EASE,0.2796,0.0392,9161
