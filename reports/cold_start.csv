@@ -1,0 +1,13 @@
+books_rated,model,ndcg@10,hit_rate@10
+1,Most popular,0.0899,0.4468
+1,Item-kNN (cosine),0.0918,0.4201
+1,EASE,0.082,0.4265
+3,Most popular,0.0899,0.4468
+3,Item-kNN (cosine),0.1338,0.5505
+3,EASE,0.1122,0.5382
+5,Most popular,0.0899,0.4468
+5,Item-kNN (cosine),0.1686,0.6432
+5,EASE,0.1471,0.6299
+10,Most popular,0.0899,0.4468
+10,Item-kNN (cosine),0.2024,0.7269
+10,EASE,0.1833,0.7322
