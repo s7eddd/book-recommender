@@ -1,0 +1,17 @@
+data:
+  dir: data
+  base_url: https://raw.githubusercontent.com/zygmuntz/goodbooks-10k/master/
+  test_share: 0.2          # share of each user's ratings held out
+  liked_threshold: 4       # a held-out rating of 4 or 5 counts as a hit
+  eval_users: 10000        # users scored per evaluation (random sample)
+  random_state: 42
+
+models:
+  item_knn_neighbours: 100
+  ease_lambdas: [100, 300, 1000, 3000]   # tuned on a validation split
+  als_factors: [64, 128]
+  als_iterations: 15
+  als_regularization: 0.05
+  als_alpha: 10
+
+k: 10
