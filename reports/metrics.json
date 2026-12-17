@@ -1,0 +1,53 @@
+{
+  "ratings": 5976479,
+  "users": 53424,
+  "books": 10000,
+  "eval_users": 10000,
+  "ease_lambda": 100,
+  "als_factors": 128,
+  "test": {
+    "Most popular": {
+      "precision@10": 0.0794,
+      "recall@10": 0.0819,
+      "ndcg@10": 0.0901,
+      "hit_rate@10": 0.4452,
+      "catalog_coverage": 0.0039,
+      "median_popularity_rank": 6.0,
+      "users": 9991
+    },
+    "Item-kNN (cosine)": {
+      "precision@10": 0.2413,
+      "recall@10": 0.2496,
+      "ndcg@10": 0.2867,
+      "hit_rate@10": 0.8412,
+      "catalog_coverage": 0.3773,
+      "median_popularity_rank": 68.0,
+      "users": 9991
+    },
+    "ALS matrix factorisation": {
+      "precision@10": 0.2554,
+      "recall@10": 0.265,
+      "ndcg@10": 0.284,
+      "hit_rate@10": 0.8781,
+      "catalog_coverage": 0.2922,
+      "median_popularity_rank": 230.0,
+      "users": 9991
+    },
+    "EASE": {
+      "precision@10": 0.365,
+      "recall@10": 0.3777,
+      "ndcg@10": 0.4125,
+      "hit_rate@10": 0.9428,
+      "catalog_coverage": 0.5137,
+      "median_popularity_rank": 259.0,
+      "users": 9991
+    }
+  },
+  "ease_vs_popular_ndcg_lift": 4.58,
+  "to_read_hit_rate": {
+    "Most popular": 0.1523,
+    "Item-kNN (cosine)": 0.2591,
+    "ALS matrix factorisation": 0.3034,
+    "EASE": 0.2796
+  }
+}
